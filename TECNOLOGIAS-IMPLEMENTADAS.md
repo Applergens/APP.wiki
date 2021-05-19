@@ -1,4 +1,3 @@
-## TECNOLOGIAS IMPLEMENTADAS
 * JavaScript: Codigo ejecutable de la aplicación.
 * Node.js
 * Cordova.js

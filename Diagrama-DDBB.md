@@ -1,1 +1,1 @@
-![](https://ibb.co/CBgzFPF)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/b1TPnbn/Captura.png" alt="Captura" border="0"></a>

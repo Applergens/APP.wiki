@@ -18,12 +18,3 @@ Para ambos casos se nos abrirá un menú con dos opciones:
   - Vemos la información del usuario, con 2 botones para editar información:
     > Cambiar contraseña: Abre una ventana para cambiar la contraseña mediante la contraseña antigua y una nueva.
     > Cambiar alergias: Abre una ventana con todos los alérgenos, dejando ver seleccionados los que ya hay marcados por el usuario.
-
-## Tecnologías implementadas
-* JavaScript: Código ejecutable de la aplicación.
-* Node.js
-* Cordova.js
-* HTML5: Para la parte visual de la aplicación.
-* CSS: Para los estilos de HTML5.
-* AJAX: Conexión al servidor de la aplicación.
-* jQuery
